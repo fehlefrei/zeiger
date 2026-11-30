@@ -1,3 +1,16 @@
 allowBuilds:
   better-sqlite3: true
   esbuild: true
+minimumReleaseAgeExclude:
+  - '@better-auth/core@1.7.26'
+  - '@better-auth/drizzle-adapter@1.7.26'
+  - '@better-auth/kysely-adapter@1.7.26'
+  - '@better-auth/memory-adapter@1.7.26'
+  - '@better-auth/mongo-adapter@1.7.26'
+  - '@better-auth/prisma-adapter@1.7.26'
+  - '@better-auth/telemetry@1.7.26'
+  - '@lucide/svelte@1.75.0'
+  - better-auth@1.7.26
+  - better-call@1.4.6
+  - svelte-check@4.7.9
+  - tailwind-merge@3.7.2
