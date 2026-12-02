@@ -1,0 +1,3 @@
+<div>
+  ZeigerCard Stub
+</div>

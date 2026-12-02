@@ -2,7 +2,7 @@
 	import type { PageProps } from './$types';
 	let { params }: PageProps = $props();
 
-	// const post = $derived(await getPost(params.slug));
+	// const shortcuts = $derived(await getPost(params.slug));
 </script>
 
 <h1>Post Title</h1>
