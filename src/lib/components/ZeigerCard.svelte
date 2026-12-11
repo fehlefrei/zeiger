@@ -10,7 +10,9 @@
 	<Card.Header>
 		<Card.Title>{shortcut.title}</Card.Title>
 		{#if shortcut.url}
-			<Card.Description class="truncate">{shortcut.url}</Card.Description>
+			<Card.Description class="truncate">
+				<a class="hover:underline" href={shortcut.url}>{shortcut.url}</a>
+			</Card.Description>
 		{/if}
 	</Card.Header>
 	{#if tags.length}
